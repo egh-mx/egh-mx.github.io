@@ -251,28 +251,25 @@
 
     <!-- Encabezado con la Imagen del Logotipo -->
     <div class="logo-header-container">
-      <!-- Asegúrate de colocar la ruta correcta de tu imagen en el atributo src (ej. src="tu-logo.png") -->
       <img src="img/img1.png" alt="Postres Alina - Hechos con mucho amor" class="logo-header-img">
     </div>
 
-    <div class="row g-4">
-      <!-- Columna Izquierda: Postres y Tamaños Unificados -->
-      <div class="col-md-6" id="seccion-postres">
-        <div class="card card-pink p-4 h-100 shadow-sm">
+    <!-- Contenedor principal de una sola columna -->
+    <div class="row justify-content-center">
+      <div class="col-lg-8 col-md-10 d-flex flex-column gap-4">
+
+        <!-- Sección: Postres -->
+        <div class="card card-pink p-4 shadow-sm" id="seccion-postres">
           <div class="text-center">
             <h3 class="text-pink">Vaso de postre</h3>
           </div>
 
-          <!-- Espacio para Imagen Ilustrativa: img1 -->
+          <!-- Espacio para Imagen Ilustrativa -->
           <div class="menu-image-container">
-            <!-- Asegúrate de colocar la ruta correcta de tu imagen en el atributo src (ej. src="tu-logo.png") -->
             <img src="img/img2.png" alt="Postres Alina - Hechos con mucho amor" class="logo-header-img">
           </div>
 
           <!-- Lista de Opciones de Postre -->
-          <div class="menu-item border-0 mb-2">
-            <span class="item-name text-pink">Vaso de postre</span>
-          </div>
           <div class="menu-item border-0 mb-2">
             <span class="item-name text-pink">Uvas con crema</span>
           </div>
@@ -304,6 +301,19 @@
             <span class="item-name text-pink">Arroz con leche</span>
           </div>
 
+          <!-- Subsección: Toppings para Postres -->
+          <div class="section-divider text-center">
+            <h4 class="text-pink brand-font fs-3 mb-2">Toppings para Postres</h4>
+          </div>
+          <div class="bg-white p-3 rounded-3 border border-pink shadow-sm mb-3">
+            <span class="d-block text-pink fw-bold mb-1" style="font-size: 0.9rem;">Elige tus favoritos:</span>
+            <span class="d-block text-muted" style="font-size: 0.85rem;">• Gotas de chocolate</span>
+            <span class="d-block text-muted" style="font-size: 0.85rem;">• Gotas de chocolate blanco</span>
+            <span class="d-block text-muted" style="font-size: 0.85rem;">• Granillo de chocolate</span>
+            <span class="d-block text-muted" style="font-size: 0.85rem;">• Granillo de café</span>
+            <span class="d-block text-muted" style="font-size: 0.85rem;">• Granillo de colores</span>
+          </div>
+
           <!-- Subsección: Tamaños y Precios -->
           <div class="section-divider text-center">
             <h4 class="text-pink brand-font fs-3 mb-3">Tamaños</h4>
@@ -322,10 +332,6 @@
             <span class="price text-pink">$65.00</span>
           </div>
         </div>
-      </div>
-
-      <!-- Columna Derecha: Waffles, Snacks y Alitas/Costillas -->
-      <div class="col-md-6 d-flex flex-column gap-4">
 
         <!-- Sección: Waffles -->
         <div class="card card-cyan p-4 shadow-sm" id="seccion-waffles">
@@ -333,28 +339,46 @@
             <h3 class="text-cyan">Waffles</h3>
           </div>
 
-          <!-- Espacio para Imagen Ilustrativa: img2 -->
+          <!-- Espacio para Imagen Ilustrativa -->
           <div class="menu-image-container">
             <img src="img/img3.jpg" alt="Postres Alina - Hechos con mucho amor" class="logo-header-img">
           </div>
 
-          <div class="menu-item mt-2 border-0 mb-3">
-            <div>
-              <span class="item-name text-cyan">Base de nutella c/fruta</span>
-              <span class="item-desc">(o chispas de chocolate blanco)</span>
-            </div>
+          <div class="menu-item mt-2 border-0 mb-2">
+            <span class="item-name text-cyan">Base de nutella c/fruta</span>
           </div>
-          <div class="menu-item border-0 mb-3">
-            <div>
-              <span class="item-name text-cyan">Base de lechera c/fruta</span>
-              <span class="item-desc">(o chispas de chocolate blanco)</span>
-            </div>
+          <div class="menu-item border-0 mb-2">
+            <span class="item-name text-cyan">Base de lechera c/fruta</span>
+          </div>
+          <div class="menu-item border-0 mb-2">
+            <span class="item-name text-cyan">Base de hershey’s c/fruta</span>
+          </div>
+          <div class="menu-item border-0 mb-2">
+            <span class="item-name text-cyan">Base de miel de maple c/fruta</span>
           </div>
           <div class="menu-item mb-3 pb-3 border-bottom border-cyan">
-            <div>
-              <span class="item-name text-cyan">Base de hershey’s c/fruta</span>
-              <span class="item-desc">(o chispas de chocolate blanco)</span>
-            </div>
+            <span class="item-name text-cyan">Base de cajeta c/fruta</span>
+          </div>
+
+          <!-- Subsección: Frutas para Waffles -->
+          <div class="section-divider text-center" style="border-top-color: #80deea;">
+            <h4 class="text-cyan brand-font fs-4 mb-2">Frutas Disponibles</h4>
+          </div>
+          <div class="bg-white p-2 rounded-3 border border-info shadow-sm mb-3 text-center" style="font-size: 0.85rem;">
+            <span class="text-cyan fw-bold">Fresa, Plátano y Durazno</span>
+          </div>
+
+          <!-- Subsección: Toppings para Waffles -->
+          <div class="section-divider text-center" style="border-top-color: #80deea;">
+            <h4 class="text-cyan brand-font fs-4 mb-2">Toppings para Waffles</h4>
+          </div>
+          <div class="bg-white p-3 rounded-3 border border-info shadow-sm mb-3">
+            <span class="d-block text-cyan fw-bold mb-1" style="font-size: 0.9rem;">Elige tus favoritos:</span>
+            <span class="d-block text-muted" style="font-size: 0.85rem;">• Gotas de chocolate</span>
+            <span class="d-block text-muted" style="font-size: 0.85rem;">• Gotas de chocolate blanco</span>
+            <span class="d-block text-muted" style="font-size: 0.85rem;">• Granillo de chocolate</span>
+            <span class="d-block text-muted" style="font-size: 0.85rem;">• Granillo de café</span>
+            <span class="d-block text-muted" style="font-size: 0.85rem;">• Granillo de colores</span>
           </div>
 
           <div class="menu-item mt-3">
@@ -383,7 +407,6 @@
             <h3 class="text-yellow">Snacks</h3>
           </div>
 
-          <!-- Espacio para Imagen Ilustrativa: img3 -->
           <div class="menu-image-container">
             <img src="img/img4.jpg" alt="Postres Alina - Hechos con mucho amor" class="logo-header-img">
           </div>
@@ -437,18 +460,17 @@
             <h3 class="text-orange">Alitas y Costillas</h3>
           </div>
 
-          <!-- Espacio para Imagen Ilustrativa: img4 -->
           <div class="menu-image-container">
             <img src="img/img5.jpg" alt="Postres Alina - Hechos con mucho amor" class="logo-header-img">
           </div>
 
           <div class="text-center mb-3">
             <p class="item-desc mb-2"><strong>Incluyen papas.</strong> Elige tu salsa:</p>
-            <div class="bg-white p-2 rounded-3 border border-warning shadow-sm mx-auto"
-              style="font-size: 0.85rem; line-height: 1.4;">
-              <span class="d-block text-orange fw-bold">BBQ Tradicional</span>
-              <span class="d-block text-orange fw-bold">Mango Habanero</span>
-              <span class="d-block text-orange fw-bold">Tamarindo Habanero</span>
+            <div class="bg-white p-3 rounded-3 border border-warning shadow-sm mx-auto text-start"
+              style="font-size: 0.85rem; line-height: 1.6; max-width: 250px;">
+              <span class="d-block text-orange fw-bold">• BBQ Tradicional</span>
+              <span class="d-block text-orange fw-bold">• Mango Habanero</span>
+              <span class="d-block text-orange fw-bold">• Tamarindo Habanero</span>
             </div>
           </div>
 
@@ -491,7 +513,6 @@
     <!-- Pie de página con el Logotipo de WhatsApp -->
     <div class="text-center mt-5">
       <a href="https://wa.me/525576060616" target="_blank" class="footer-whatsapp brand-font fs-3">
-        <!-- Logo oficial completo de WhatsApp en SVG -->
         <svg xmlns="http://www.w3.org/2000/svg" width="38" height="38" fill="currentColor" viewBox="0 0 16 16">
           <path
             d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c-.003 1.396.36 2.753 1.051 3.951L.1 15.5l3.725-.975a7.86 7.86 0 0 0 3.93 1.054h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.228h-.003a5.86 5.86 0 0 1-2.986-.814l-.214-.127-2.217.581.59-2.164-.139-.221a5.85 5.85 0 0 1-.894-3.097c.004-3.228 2.625-5.85 5.853-5.85a5.86 5.86 0 0 1 4.148 1.715 5.86 5.86 0 0 1 1.716 4.149c-.005 3.23-2.627 5.85-5.854 5.85z" />
@@ -504,8 +525,19 @@
 
   </div>
 
-  <!-- Bootstrap JS para que funcione el menú colapsable en celulares -->
+  <!-- Bootstrap JS y Script para cerrar el menú móvil automáticamente -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.querySelectorAll('.navbar-nav .nav-link').forEach(function (link) {
+      link.addEventListener('click', function () {
+        var navbarCollapse = document.getElementById('navbarNav');
+        if (navbarCollapse.classList.contains('show')) {
+          var bsCollapse = new bootstrap.Collapse(navbarCollapse);
+          bsCollapse.hide();
+        }
+      });
+    });
+  </script>
 </body>
 
 </html>
